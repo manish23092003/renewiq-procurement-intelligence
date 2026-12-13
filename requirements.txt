@@ -1,0 +1,4 @@
+# Core decision engines (renewal_solver.py, renewal_solver_hardened.py) and
+# automation pipeline (pipeline_runner.py) require only Python 3.9+ / 3.12+ standard library.
+# Install backend API dependencies via:
+-r backend/requirements.txt
